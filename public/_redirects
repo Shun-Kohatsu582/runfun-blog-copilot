@@ -1,4 +1,2 @@
 # Cloudflare Pages redirects file
-
-# SPA fallback
-/*    /index.html   200
+# Static site: no SPA fallback (unknown URLs should 404)

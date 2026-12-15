@@ -11,6 +11,7 @@ interface Props {
 
 const { title, description = t("common.description"), isHomePage = false } = Astro.props;
 const currentLanguage = i18next.language;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -30,6 +31,13 @@ const currentLanguage = i18next.language;
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <meta property="og:type" content={isHomePage ? 'website' : 'article'} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:site_name" content="RunFun BLOG" />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/svg+xml" href={import.meta.env.BASE_URL + 'favicon.svg?v=2'} />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
