@@ -43,7 +43,7 @@ Bitwardenに入れて終わり、じゃない。使い回しの棚卸しまで�
 ## 物理キーの居場所
 
 パスキーはスマホやPCの生体認証で普段は足りる。ただ、管理者アカウントやBitwardenのマスターキーみたいな「ここを破られたら全部終わる」場所には、物理キーを分けて持つ意味がある。  
-[YubiKey（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyubico%2F5060408462331%2F)はその定番だ。端末の外に鍵がある、というだけで攻撃の前提が変わる。
+[YubiKey（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyubico%252F5060408462331%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyubico%252F5060408462331%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))はその定番だ。端末の外に鍵がある、というだけで攻撃の前提が変わる。
 
 ## おわりに
 

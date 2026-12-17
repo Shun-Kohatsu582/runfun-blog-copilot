@@ -70,7 +70,7 @@ Anthropicではキャッシュ読み取りが通常入力の0.1倍以下、つ�
 
 見回りの頻度、確認する範囲、報告の条件。ここを雑に設定すると、寝ている間に枠が溶ける。任せる範囲を決めるのと同じくらい、「どこまで自動で回すか」を決めることが大事だ。
 
-結局、指示を具体的に書く作業はキーボードを叩く作業だ。毎日触る道具は快適な方がいい。[HHKB（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=38582&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpfu%2Fhhkb-hybrid-type-s-jp-sum%2F) みたいな定番に投資するのは、悪くない選択だと思う。
+結局、指示を具体的に書く作業はキーボードを叩く作業だ。毎日触る道具は快適な方がいい。[HHKB（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fpfu%252Fhhkb-hybrid-type-s-jp-sum%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fpfu%252Fhhkb-hybrid-type-s-jp-sum%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) みたいな定番に投資するのは、悪くない選択だと思う。
 
 ## おわりに
 

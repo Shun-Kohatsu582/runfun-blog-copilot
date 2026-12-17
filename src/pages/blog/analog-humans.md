@@ -50,7 +50,7 @@ AIは情報を生み出せる。文章も、画像も、設計図も作れる。
 
 アナログかデジタルか、という二択ではない。役割分担の話だ。画面の中は機械に、画面の外は人間に。その線引きを自分でできるかどうかが分かれ目になる。
 
-紙とペンみたいな道具も、その延長だ。[万年筆（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpenroom%2F2610%2F) で書く。[トラベラーズノート（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsstationery%2Ftravelers-r%2F) に残す。画面の外に自分の手つきを持つというのは、こういう地味な積み重ねだと思う。
+紙とペンみたいな道具も、その延長だ。[万年筆（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fpenroom%252F2610%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fpenroom%252F2610%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) で書く。[トラベラーズノート（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftsstationery%252Ftravelers-r%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftsstationery%252Ftravelers-r%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) に残す。画面の外に自分の手つきを持つというのは、こういう地味な積み重ねだと思う。
 
 ## おわりに
 

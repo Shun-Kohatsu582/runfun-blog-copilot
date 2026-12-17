@@ -60,12 +60,12 @@ VPN機器の更新は放置され、多要素認証は入っていない。監�
 
 - VPN機器などのファームウェア更新を放置しない。外に出ている機器から棚卸しする
 - 多要素認証は全アカウントに。リモートアクセスと管理者は例外なし。漏洩したパスワードだけで入れない形にする  
-物理キーなら[YubiKey（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fyubico%2F5060408462331%2F)が定番だ。管理者アカウントだけでも用意する価値がある
+物理キーなら[YubiKey（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyubico%252F5060408462331%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fyubico%252F5060408462331%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))が定番だ。管理者アカウントだけでも用意する価値がある
 - 管理者アカウントと日常業務のアカウントを分ける
 - ネットワークを部署単位などで分けて、侵入されても横に広がらないようにする
 - バックアップはネットワークから離れた場所にも置く。そして戻せるか試す  
-[外付けSSD（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fitgm%2F4560441096179%2F)を1台用意して、普段は外しておくだけでも違う
-- 端末のセキュリティソフトを期限切れで放置しない。[ウイルスバスター（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrendmicro%2Fvb_03%2F)みたいな定番でいい。切らすのが一番まずい
+[外付けSSD（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fitgm%252F4560441096179%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fitgm%252F4560441096179%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))を1台用意して、普段は外しておくだけでも違う
+- 端末のセキュリティソフトを期限切れで放置しない。[ウイルスバスター（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftrendmicro%252Fvb_03%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftrendmicro%252Fvb_03%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))みたいな定番でいい。切らすのが一番まずい
 - 何かあったときの連絡先と報告先を、平時に決めておく
 
 ## おわりに

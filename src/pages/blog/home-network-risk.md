@@ -33,9 +33,9 @@ IPAは2025年10月、家庭用ルーター等がORBとして悪用されるお�
 - 管理画面のパスワードを初期設定から変える。これが全ての前提
 - ファームウェアは自動更新を有効にする。手動なら、思い出したときじゃなく定期的に見る
 - 管理画面に、見覚えのないVPN・DDNS・外部管理の設定やアカウントがないか確認する。あったら初期化して、ファームウェアを最新にして、パスワードを変える（警察庁の注意喚起でもこの手順だ）
-- サポートの終わった機種は買い替える。[Wi-Fiルーター（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fjism%2F4981254068281-44-35099-n%2F)は数年単位で使うものだから、更新が続いている現行機にする
+- サポートの終わった機種は買い替える。[Wi-Fiルーター（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fjism%252F4981254068281-44-35099-n%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fjism%252F4981254068281-44-35099-n%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))は数年単位で使うものだから、更新が続いている現行機にする
 - IoT機器はゲストネットワークなどに分けて、仕事用PCと同じネットワークに置かない
-- 仕事で使う端末の対策ソフトは切らさない。[ウイルスバスター（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftrendmicro%2Fvb_03%2F)みたいな定番でいい
+- 仕事で使う端末の対策ソフトは切らさない。[ウイルスバスター（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftrendmicro%252Fvb_03%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftrendmicro%252Fvb_03%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))みたいな定番でいい
 
 ## おわりに
 
