@@ -63,7 +63,7 @@ SQLインジェクションだ。何十年も前から知られた古典だ。
 
 なお調査には、楽天グループと楽天銀行に加え、みずほフィナンシャルグループと外部専門家も参加している。外部の目を入れたこと自体は、評価できる動きだ。
 
-地味な基本といえば、手元の開発環境も同じだ。毎日触る道具は生産性に直結する。[HHKB（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=38582&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpfu%2Fhhkb-hybrid-type-s-jp-sum%2F) と [27インチ4Kモニター（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=38582&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fgadgeteer%2Fp2725qe%2F) みたいな定番に投資するのは、悪くない選択だと思う。
+地味な基本といえば、手元の開発環境も同じだ。毎日触る道具は生産性に直結する。[HHKB（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fpfu%252Fhhkb-hybrid-type-s-jp-sum%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fpfu%252Fhhkb-hybrid-type-s-jp-sum%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) と [27インチ4Kモニター（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgadgeteer%252Fp2725qe%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgadgeteer%252Fp2725qe%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) みたいな定番に投資するのは、悪くない選択だと思う。
 
 ## おわりに
 

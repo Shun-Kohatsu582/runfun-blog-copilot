@@ -59,7 +59,7 @@ Duetの作業はClaude本体やClaude Codeと同じ利用上限を共有する�
 
 正直、最初は半信半疑だった。でも「作業場と記憶が残る」ことが効いて、頼むたびに前提を説明し直す手間が消えた。これが常駐型の本質だと思う。
 
-作業場がクラウドにあると、手元の端末は軽くて済む。[MacBook Air（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=38582&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftry3%2F4549995656664%2F) みたいな軽いノートと、移動中に音声でやり取りするための [AirPods Pro（楽天市場）](https://af.moshimo.com/af/c/click?a_id=5968869&p_id=54&pc_id=54&pl_id=38582&url=https%3A%2F%2Fitem.rakuten.co.jp%2Frakutenmobile-store%2Fapple-rm2509012%2F) があれば十分回る。
+作業場がクラウドにあると、手元の端末は軽くて済む。[MacBook Air（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftry3%252F4549995656664%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftry3%252F4549995656664%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) みたいな軽いノートと、移動中に音声でやり取りするための [AirPods Pro（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Frakutenmobile-store%252Fapple-rm2509012%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Frakutenmobile-store%252Fapple-rm2509012%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) があれば十分回る。
 
 ## 君ならどっち？
 
