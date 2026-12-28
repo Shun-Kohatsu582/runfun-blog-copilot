@@ -64,7 +64,7 @@ AIを使うな、とは言わない。使わない方が損だ。それは変わ
 
 任せる部分と、自分でやる部分。その線引きを自分で引けるかどうかが、AI時代の学生の分かれ目だと思う。
 
-道具の話をすれば、学生のうちに自分のPCを持って、AIも開発も全部その上で回すのが一番早いと思う。定番は[MacBook Air（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftry3%252F4549995656664%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftry3%252F4549995656664%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))だ。
+道具の話をすれば、学生のうちに自分のPCを持って、AIも開発も全部その上で回すのが一番早いと思う。定番は[MacBook Air（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftry3%252F4549995656664%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Ftry3%252F4549995656664%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) / [MacBook Air（Amazon）](https://px.a8.net/svt/ejp?a8mat=4BISVB+FJNHF6+249K+BWGDT&a8ejpredirect=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0GR1VMZRD%3Ftag%3Da8-affi-322946-22![](https://www15.a8.net/0.gif?a8mat=4BISVB+FJNHF6+249K+BWGDT))だ。
 
 ## 出典
 

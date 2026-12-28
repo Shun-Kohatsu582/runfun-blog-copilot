@@ -98,7 +98,7 @@ PHPもNode.jsも、サポート期間が終われば修正は止まる。その�
 
 あなたのシステムは、次にいつバージョンアップする予定だろうか。
 
-地味な作業ほど、道具はまともなものを揃えたい。画面が広いだけで確認作業はかなり楽になる。[27インチ4Kモニター（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgadgeteer%252Fp2725qe%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgadgeteer%252Fp2725qe%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1))あたりは、その投資として悪くないと思う。
+地味な作業ほど、道具はまともなものを揃えたい。画面が広いだけで確認作業はかなり楽になる。[27インチ4Kモニター（楽天市場）](https://rpx.a8.net/svt/ejp?a8mat=4BISVB+DUBU42+2HOM+BW8O1&rakuten=y&a8ejpredirect=http%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F0ea62065.34400275.0ea62066.204f04c0%2Fa26121702244_4BISVB_DUBU42_2HOM_BW8O1%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgadgeteer%252Fp2725qe%252F%26m%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fgadgeteer%252Fp2725qe%252F![](https://www19.a8.net/0.gif?a8mat=4BISVB+DUBU42+2HOM+BW8O1)) / [27インチ4Kモニター（Amazon）](https://px.a8.net/svt/ejp?a8mat=4BISVB+FJNHF6+249K+BWGDT&a8ejpredirect=https%3A%2F%2Fwww.amazon.co.jp%2Fdp%2FB0F4P69Y89%3Ftag%3Da8-affi-322946-22![](https://www15.a8.net/0.gif?a8mat=4BISVB+FJNHF6+249K+BWGDT))あたりは、その投資として悪くないと思う。
 
 ## 出典
 
